@@ -8,7 +8,7 @@
 Entidad principal del contexto de usuarios. Es la raíz de agregado porque agrupa las operaciones relacionadas a un usuario. Tiene métodos como modificarPerfil() y modificarPreferencias().
 
 **UsuarioComún y Administrador** (Entity)
-Tipos de Usuario, distinguen roles.
+Tipos de Usuario, distinguen roles por patron de diseño.
 
 **RepositorioUsuario** (Repository)
 Encapsula el acceso a la persistencia de usuarios con operaciones CRUD sobre el agregado Usuario.
